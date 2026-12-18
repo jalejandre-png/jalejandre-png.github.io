@@ -15,7 +15,7 @@ if(!reduce&&rings.length)addEventListener('mousemove',function(e){var x=e.client
 /* hero: entrada escalonada */
 if(hero)$$('.kick,h1,.lead,.cta,.meta',hero).forEach(function(e,i){e.classList.add('entra');e.style.animationDelay=(i*.12)+'s'});
 /* revelar al hacer scroll */
-var sel='section h2,section h3,.caso p,.card,.pilar,.tray li,.capa,.cifra,.falta,.ficha,.agente,.tel,.video,table,.modelo,.peldanos,.paso,.hitos li,.rueda-bloque,.carriles-scroll,.cierre,.antes,figure';
+var sel='section h2,section h3,.caso p,.card,.pilar,.tray li,.capa,.cifra,.falta,.ficha,.agente,.tel,.video,table,.modelo,.peldanos,.paso,.hitos li,.rueda-bloque,.carriles-scroll,.cierre,.antes,figure,.camino,.etapa,.disciplinas,.formacion div';
 var items=$$(sel).filter(function(e){return !e.closest('.hero')});
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;var e=en.target;
  var sibs=e.parentNode?Array.prototype.indexOf.call(e.parentNode.children,e):0;e.style.transitionDelay=Math.min(sibs%6,5)*.07+'s';
@@ -63,4 +63,11 @@ if(car){var celdas=$$(':scope > div',car),cols=7,filas=[];celdas.forEach(functio
 $$('.agente[data-ej]').forEach(function(a){var p=d.createElement('div');p.className='ejemplo';p.innerHTML='<b>Ejemplo</b>'+a.dataset.ej;a.appendChild(p);
  var t=d.createElement('button');t.className='verej';t.textContent='Ver un ejemplo';a.insertBefore(t,a.querySelector('.nodecide'));
  t.addEventListener('click',function(){a.classList.toggle('abierto');t.textContent=a.classList.contains('abierto')?'Ocultar el ejemplo':'Ver un ejemplo'})});
+
+/* trayectoria: etapas y disciplinas */
+var et=$$('.etapa'),dis=$$('.disciplinas span'),dbox=d.querySelector('.disciplinas');
+function marca(es){var any=false;dis.forEach(function(x){var on=es&&x.dataset.e.split(' ').some(function(v){return es.indexOf(v)>-1});x.classList.toggle('on',!!on);any=any||on});if(dbox)dbox.classList.toggle('foco',!!es);et.forEach(function(e){e.classList.toggle('on',!!es&&es.indexOf(e.dataset.e)>-1)})}
+et.forEach(function(e){e.addEventListener('mouseenter',function(){marca([e.dataset.e])});e.addEventListener('mouseleave',function(){marca(null)});e.addEventListener('click',function(){marca([e.dataset.e])})});
+dis.forEach(function(x){x.addEventListener('mouseenter',function(){marca(x.dataset.e.split(' '));dis.forEach(function(y){y.classList.toggle('on',y===x)})});x.addEventListener('mouseleave',function(){marca(null)})});
+
 })();

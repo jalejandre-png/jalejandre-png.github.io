@@ -228,3 +228,32 @@ nav ul a:hover::after{transform:scaleX(1)}
 .agente.abierto .ejemplo{max-height:340px}
 .quieto *{animation:none!important;transition:none!important}
 .agentes{align-items:start}
+
+/* trayectoria */
+#trayectoria .sub{margin-top:60px}
+.tray-cifras .cifra b{font-size:38px}
+.camino{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:56px;position:relative}
+.camino::before{content:"";position:absolute;left:0;right:0;top:9px;height:3px;background:linear-gradient(90deg,var(--morado),var(--lime))}
+.js .camino::before{transform:scaleX(0);transform-origin:0 50%;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.js .camino.visto::before{transform:scaleX(1)}
+.etapa{position:relative;padding-top:34px;cursor:default;transition:transform .3s}
+.etapa .punto{position:absolute;top:0;left:0;width:21px;height:21px;border-radius:50%;background:var(--bg);border:4px solid var(--lime);transition:transform .3s,background .3s}
+.etapa[data-e="1"] .punto{border-color:var(--morado)}.etapa[data-e="2"] .punto{border-color:#B07AC0}.etapa[data-e="3"] .punto{border-color:#C3B65A}
+.etapa .f{color:var(--sub);font-size:14px;font-weight:600}
+.etapa b{display:block;font-size:20px;margin:6px 0 8px}
+.etapa span{color:var(--sub);font-size:15px;display:block}
+.etapa:hover,.etapa.on{transform:translateY(-4px)}
+.etapa:hover .punto,.etapa.on .punto{transform:scale(1.35);background:var(--lime)}
+.disciplinas{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;max-width:900px}
+.disciplinas span{padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:15px;cursor:default;transition:all .25s}
+.disciplinas span.on{background:var(--lime);color:#2E2D2F;border-color:var(--lime);transform:translateY(-2px)}
+.disciplinas.foco span:not(.on){opacity:.35}
+.formacion{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:22px 0 10px}
+.formacion div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;transition:transform .25s,border-color .25s}
+.formacion div:hover{transform:translateY(-4px);border-color:var(--lime)}
+.formacion i{display:block;font-style:normal;color:var(--lime);font-size:13px;font-weight:700;letter-spacing:.06em}
+.formacion b{display:block;font-size:17px;margin:6px 0 4px;line-height:1.3}
+.formacion span{color:var(--sub);font-size:14px}
+.formacion .certs{border-color:var(--morado)}
+@media(max-width:800px){.camino{grid-template-columns:1fr 1fr;row-gap:36px}.camino::before{display:none}}
+@media(max-width:520px){.camino{grid-template-columns:1fr}}
