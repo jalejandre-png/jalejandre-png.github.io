@@ -1,0 +1,205 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caso: un ciclo de planeación que ya no depende de mí · Jesús Alejandre</title>
+<meta name="description" content="Cómo convertí la planeación semanal de un equipo de producto en un ciclo donde ocho agentes de IA proponen, cada líder decide su criterio y yo firmo solo lo mío.">
+<meta property="og:title" content="Caso: un ciclo de planeación que ya no depende de mí">
+<meta property="og:description" content="Ocho agentes proponen, los líderes deciden y el director firma lo suyo. Qué cambió, qué falta medir y qué tuvimos que corregir.">
+<meta property="og:image" content="https://jalejandre-png.github.io/img/og-planeacion.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../estilo.css"></head><body>
+<nav><div class="wrap"><a class="marca" href="../index.html">Jesús Alejandre<span>.</span></a><ul><li><a href="../index.html#casos">Casos</a></li><li><a href="../index.html#contacto">Contacto</a></li></ul></div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="kick">Caso 02 · Equipos que no dependen de una persona</div>
+  <h1 style="font-size:clamp(36px,5.4vw,64px)">Un ciclo de planeación que <em>ya no depende de mí.</em></h1>
+  <p class="lead">Ocho agentes de IA proponen. Cada líder decide su criterio. Yo firmo solo lo que es mío.</p>
+  <div class="meta">
+    <div><b>Mi rol</b><span>Director de Producto. Diseñé el ciclo, el modelo de datos y los procedimientos de cada agente.</span></div>
+    <div><b>Equipo</b><span>De cinco a ocho líderes de frente, cada uno con su parte del plan del mes.</span></div>
+    <div><b>Periodo</b><span>Agosto a diciembre de 2026.</span></div>
+    <div><b>Estado</b><span>En uso cada semana. Cada fase todavía la dispara una persona.</span></div>
+  </div>
+</div></header>
+
+<section class="caso" style="padding-top:20px;border:0"><div class="wrap">
+
+<h2 style="margin-top:20px">El problema</h2>
+<p>Hasta septiembre, el plan de la semana lo escribía yo. Viernes o sábado redactaba un documento para todo el equipo y el lunes, además, una nota individual para cada líder. Yo lo revisaba, yo lo compartía y yo era quien recordaba qué se había prometido.</p>
+<p>Eso tenía tres costos. Si yo no estaba, no había plan. Los líderes ejecutaban criterios que no habían escrito, así que defendían poco lo que no era suyo. Y medíamos actividad, no compromiso: cuánto tardaban las tareas, no si cumplimos lo que dijimos.</p>
+
+<h2>La idea central</h2>
+<p>La unidad del sistema no es el documento. Es el <b>criterio de éxito</b>, con un identificador que no cambia en todo el mes. El plan del mes, el plan de la semana, el cierre y el reporte a dirección general son vistas distintas de las mismas filas. Por eso un agente puede armar el borrador del lunes con lo que se cerró el viernes, sin que nadie lo copie a mano.</p>
+
+<div class="rueda-bloque">
+  <div class="rueda"><svg viewBox="0 0 520 520" role="img" aria-label="Rueda del ciclo: mes, lunes, martes a jueves, viernes">
+<path d="M260.0,30.0 A230,230 0 0 1 486.5,220.1 L407.7,234.0 A150,150 0 0 0 260.0,110.0 Z" fill="#8B3F96"/>
+<text x="382.1" y="108.5" text-anchor="middle" font-size="15" font-weight="800" letter-spacing="1.5" fill="#F2F2F2">EL MES</text>
+<text x="382.1" y="130.5" text-anchor="middle" font-size="15" fill="#F2F2F2">Planear</text>
+<path d="M489.1,240.0 A230,230 0 0 1 280.0,489.1 L273.1,409.4 A150,150 0 0 0 409.4,246.9 Z" fill="#ABC541"/>
+<text x="391.5" y="376.1" text-anchor="middle" font-size="15" font-weight="800" letter-spacing="1.5" fill="#2E2D2F">LUNES</text>
+<text x="391.5" y="398.1" text-anchor="middle" font-size="13" fill="#2E2D2F">Comprometer</text>
+<path d="M260.0,490.0 A230,230 0 0 1 30.9,280.0 L110.6,273.1 A150,150 0 0 0 260.0,410.0 Z" fill="#57565A"/>
+<text x="131.6" y="394.1" text-anchor="middle" font-size="15" font-weight="800" letter-spacing="1.5" fill="#F2F2F2">MAR A JUE</text>
+<text x="131.6" y="416.1" text-anchor="middle" font-size="15" fill="#F2F2F2">Ejecutar</text>
+<path d="M30.0,260.0 A230,230 0 0 1 240.0,30.9 L246.9,110.6 A150,150 0 0 0 110.0,260.0 Z" fill="#D6A6DE"/>
+<text x="119.9" y="125.6" text-anchor="middle" font-size="15" font-weight="800" letter-spacing="1.5" fill="#2E2D2F">VIERNES</text>
+<text x="119.9" y="147.6" text-anchor="middle" font-size="15" fill="#2E2D2F">Cerrar</text>
+<circle cx="260" cy="260" r="136" fill="#3A393B" stroke="#57565A"/>
+<text x="260" y="230" text-anchor="middle" font-size="16" fill="#ABC541" font-weight="800">La misma fila</text>
+<text x="260" y="252" text-anchor="middle" font-size="16" fill="#F2F2F2" font-weight="400">de principio a fin:</text>
+<text x="260" y="274" text-anchor="middle" font-size="16" fill="#F2F2F2" font-weight="400">el criterio con</text>
+<text x="260" y="296" text-anchor="middle" font-size="16" fill="#F2F2F2" font-weight="400">identificador estable</text>
+</svg></div>
+  <div class="rueda-txt">
+    <div><b class="m1">El mes</b><span>Una sesión humana fija objetivos, pesos y metas. Un agente prepara antes y carga el plan después.</span></div>
+    <div><b class="m2">Lunes</b><span>Cada líder se compromete por escrito antes de las 11:00. En la tarde el equipo elige criterio por criterio.</span></div>
+    <div><b class="m3">Martes a jueves</b><span>Un reporte diario asíncrono de una línea: ritmo, avance y bloqueo con persona y fecha.</span></div>
+    <div><b class="m4">Viernes</b><span>El líder declara su veredicto con evidencia y lo defiende en la sesión de cierre. Lo cerrado alimenta el lunes siguiente.</span></div>
+  </div>
+</div>
+
+<h2>Quién hace qué en una semana</h2>
+<p>La regla es una sola: <b>la IA propone, el líder decide su criterio y el director firma lo que es suyo.</b> Ningún agente escribe un veredicto final. Las marcas en lima son firmas humanas.</p>
+<div class="carriles-scroll"><div class="carriles">
+  <div class="cab"></div><div class="cab">Viernes noche</div><div class="cab">Lunes mañana</div><div class="cab">Lunes tarde</div><div class="cab">Martes a jueves</div><div class="cab">Viernes mañana</div><div class="cab">Viernes tarde</div>
+
+  <div class="actor ag">Agentes</div>
+  <div class="ch ag">Arman el borrador de la semana y reparten tareas por líder</div>
+  <div class="ch ag">Reescriben cada criterio con las palabras del líder</div>
+  <div class="ch ag">Escriben lo que se eligió y preparan el reporte</div>
+  <div class="vacio"></div>
+  <div class="ch ag">Proponen un veredicto y su porqué, junto al del líder</div>
+  <div class="ch ag">Escriben el cierre y la ficha de gestión</div>
+
+  <div class="actor li">Líder de frente</div>
+  <div class="vacio"></div>
+  <div class="ch li">Se compromete: forma, fondo, talla y riesgo</div>
+  <div class="vacio"></div>
+  <div class="ch li">Reporte diario antes de las 10:00</div>
+  <div class="ch li firma">Declara veredicto, peldaño y pronóstico con evidencia</div>
+  <div class="vacio"></div>
+
+  <div class="actor eq">Equipo en sesión</div>
+  <div class="vacio"></div><div class="vacio"></div>
+  <div class="ch eq firma">Elige entre lo programado y lo refinado</div>
+  <div class="vacio"></div><div class="vacio"></div>
+  <div class="ch eq firma">Defiende y decide cada veredicto</div>
+
+  <div class="actor di">Director</div>
+  <div class="ch di">Dispara la fase (hoy a mano)</div>
+  <div class="vacio"></div>
+  <div class="ch di">Arbitra tensiones y entrega el reporte</div>
+  <div class="vacio"></div><div class="vacio"></div>
+  <div class="ch di firma">Firma la ficha de gestión de cada líder</div>
+</div></div>
+<p class="nota">En pantallas chicas, desliza para ver la semana completa.</p>
+
+<h2>Los ocho agentes</h2>
+<p>Cada agente es un procedimiento escrito con un molde fijo que ejecuta un asistente de IA. Todos tienen la misma estructura: qué lo dispara, qué lee, qué deja, cómo evita decidir por alguien y qué pasa si lo contradicen.</p>
+<div class="agentes">
+  <div class="agente" data-ej="&lt;em&gt;Entra: Roadmap: bajar un proceso de 90 a 30 minutos en el trimestre.&lt;/em&gt;&lt;em style=&quot;color:#E3E3E4&quot;&gt;Sale: Frente «Proceso A». Meta del mes: 60 minutos medidos en 3 sucursales. Unidad: sucursales medidas, total 3.&lt;/em&gt;"><div class="an">01 · Mensual</div><h3>Preparador del mes</h3><p>Lee el roadmap del trimestre y el cierre anterior. Deja un borrador por objetivo dentro de la guía que usan sus dueños.</p><div class="nodecide"><b>No decide:</b> la sesión mensual es humana. Cada criterio dice si lo firmó el director, lo propuso su dueño o lo infirió el agente.</div></div>
+  <div class="agente" data-ej="&lt;em&gt;Entra: Un criterio lleva tres semanas recorrido.&lt;/em&gt;&lt;em style=&quot;color:#E3E3E4&quot;&gt;Sale: Nota al líder: «Tú decides si lo cierras, lo sacas del mes o lo sostienes».&lt;/em&gt;"><div class="an">02 · Viernes noche</div><h3>Preparador de la semana</h3><p>Arma el plan de la semana con un formato fijo y reparte por líder sus tareas de compromiso, reporte diario y cierre.</p><div class="nodecide"><b>No decide:</b> lo que observa va como nota al líder, en voz de opción. «Este criterio lleva tres semanas recorrido. Tú decides si lo cierras, lo sacas o lo sostienes.»</div></div>
+  <div class="agente" data-ej="&lt;em&gt;Entra: «Esta semana capacito a los coordinadores, ya tengo el material.»&lt;/em&gt;&lt;em style=&quot;color:#E3E3E4&quot;&gt;Sale: «12 coordinadores capacitados en 3 sesiones, con lista de asistencia como evidencia.»&lt;/em&gt;"><div class="an">03 · Lunes 11:00</div><h3>Reescritor de criterios</h3><p>Lee solo lo que escribió el líder y reescribe cada criterio para que sea observable, tenga dueño y nombre su evidencia.</p><div class="nodecide"><b>No decide:</b> lo programado y lo refinado conviven hasta la sesión. Si el equipo elige otra versión, no la defiende.</div></div>
+  <div class="agente" data-ej="&lt;em&gt;Entra: En la sesión: «Nos quedamos con el refinado, pero que la evidencia sea el acta firmada».&lt;/em&gt;&lt;em style=&quot;color:#E3E3E4&quot;&gt;Sale: «3 sucursales con línea base medida y acta firmada por el área receptora al viernes.»&lt;/em&gt;"><div class="an">04 · Lunes tarde</div><h3>Escriba de la sesión</h3><p>Escribe la versión final de cada criterio con lo que se dijo en la sesión. Dentro de la semana, el criterio ya no cambia.</p><div class="nodecide"><b>No decide:</b> transcribe. Si el equipo marcó una opción distinta a la que el agente propuso, se respeta la del equipo.</div></div>
+  <div class="agente" data-ej="&lt;em&gt;Entra: El líder declara Logrado; hay documento terminado pero sin aceptación del área.&lt;/em&gt;&lt;em style=&quot;color:#E3E3E4&quot;&gt;Sale: «Propuesto: Parcial. El criterio pide aceptación y no hay firma. Para la sesión: ¿hay aceptación de palabra?»&lt;/em&gt;"><div class="an">05 · Viernes 12:00</div><h3>Calificador del cierre</h3><p>Califica solo la versión final del criterio con una rúbrica fija: logrado, parcial o no logrado. Prohibido agregar o quitar criterios al cierre.</p><div class="nodecide"><b>No decide:</b> su veredicto propuesto aparece junto al que declaró el líder. El final se decide en la sesión y se reportan las dos cifras.</div></div>
+  <div class="agente" data-ej="&lt;em&gt;Entra: El jueves el líder avisó que un criterio no llegaba, con nombre y fecha.&lt;/em&gt;&lt;em style=&quot;color:#E3E3E4&quot;&gt;Sale: «Anticipación: verde. Avisaste el jueves, no el viernes, y nombraste a quién y para cuándo.»&lt;/em&gt;"><div class="an">06 · Con el cierre</div><h3>Evaluador de gestión</h3><p>Hace una ficha por líder con siete lecturas en tres momentos de la semana y un acuerdo de mejora con cómo se comprueba.</p><div class="nodecide"><b>No decide:</b> el veredicto de gestión queda vacío hasta la sesión y lo firmo yo. La ficha cierra con «si no estás de acuerdo, lo platicamos y puede cambiar».</div></div>
+  <div class="agente" data-ej="&lt;em&gt;Entra: «Me gustaría ver el análisis de causas raíz antes de cerrar el mes.»&lt;/em&gt;&lt;em style=&quot;color:#E3E3E4&quot;&gt;Sale: «Criterio propuesto: análisis de causas raíz con 3 propuestas. Semana: tentativa.»&lt;/em&gt;"><div class="an">07 · Con el cierre</div><h3>Convertidor de pedidos</h3><p>Escucha lo que pedí «a partir del lunes» en la sesión de cierre y lo convierte en criterios propuestos para el dueño.</p><div class="nodecide"><b>No decide:</b> sin fecha mía, la semana queda tentativa. El líder lo refina, lo recorre o lo rechaza el lunes.</div></div>
+  <div class="agente"><div class="an">08 · Lunes tarde</div><h3>Redactor del reporte</h3><p>Prepara el resumen para dirección general: prioridades con semáforo, cada riesgo con su acción y la certeza del mes nunca sola.</p><div class="nodecide"><b>No decide:</b> yo lo reviso y lo entrego. El agente nunca lo envía directo.</div></div>
+</div>
+
+<h2>La columna vertebral</h2>
+<p>Todo vive en una sola base de datos. Cada nivel tiene un peso, y el avance del mes se calcula desde abajo.</p>
+<div class="modelo">
+  <div class="nivel n1"><b>Plan del mes</b><span>Mes operativo del 26 al 25. Estado, semanas y certeza del mes.</span>
+    <div class="nivel n2"><b>Objetivo</b><span>Escrito como resultado. Los pesos de todos los objetivos suman 1.</span>
+      <div class="nivel n3"><b>Frente</b><span>Tiene un dueño, una meta del mes y una unidad de avance con su total, fijados al inicio.</span>
+        <div class="nivel n4"><b>Criterio de éxito</b><span>Un identificador que no cambia en el mes, forma y fondo, evidencia, origen y veredicto: logrado 1, parcial 0.5 o no logrado 0.</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+<h3>Dos medidas que no se mezclan</h3>
+<p><b>Eficacia</b> responde si cumplimos lo que comprometimos esa semana. <b>Peldaño</b> responde qué tan cerca está la meta del frente. Las separamos después de descubrir que una sola medida podía dar 100% sin resultado.</p>
+<div class="peldanos">
+  <div><b>P0</b><span>Sin referencia</span><i style="width:4%"></i></div>
+  <div><b>P1</b><span>En construcción</span><i style="width:25%"></i></div>
+  <div><b>P2</b><span>Resultado parcial</span><i style="width:50%"></i></div>
+  <div><b>P3</b><span>Resultado mayoritario</span><i style="width:75%"></i></div>
+  <div><b>P4</b><span>Cumplido y verificado por un tercero</span><i style="width:100%"></i></div>
+</div>
+
+<h2>Un criterio, de principio a fin</h2>
+<p>Un caso real reescrito, con contexto y cifras cambiados.</p>
+<div class="secuencia">
+  <div class="paso"><div class="quien">Plan del mes</div><blockquote>Capacitación a coordinadores del piloto.</blockquote></div>
+  <div class="paso"><div class="quien">El líder, el lunes</div><blockquote>Esta semana capacito a los coordinadores, ya tengo el material. Confianza alta, talla M.</blockquote></div>
+  <div class="paso ag"><div class="quien">El agente propone</div><blockquote>12 coordinadores capacitados en 3 sesiones, con lista de asistencia como evidencia.</blockquote><p class="nota">Nota al líder: falta el fondo. ¿Para qué sirve la capacitación y qué no puede ponerse en riesgo?</p></div>
+  <div class="paso fi"><div class="quien">El equipo firma</div><blockquote>Lo mismo, más el fondo: que cada coordinador pueda operar el piloto con sus grupos desde la semana siguiente.</blockquote></div>
+  <div class="paso ve"><div class="quien">Viernes</div><blockquote>11 de 12. El que faltó arrancaba con grupos nuevos la semana siguiente, así que el faltante sí toca el fondo. <b>Parcial.</b></blockquote><p class="nota">En otro frente, esa misma semana, 20 de 21 con el fondo intacto fue Logrado.</p></div>
+</div>
+
+<h2>Antes y después</h2>
+<table>
+<tr><th></th><th>Antes</th><th>Después</th></tr>
+<tr><td>Quién escribe el plan</td><td>Yo, el fin de semana, más una nota individual por líder.</td><td>Un agente arma el borrador, cada líder refina lo suyo y el equipo elige en sesión.</td></tr>
+<tr><td>Quién revisa</td><td>Yo, solo, antes de compartir.</td><td>El equipo, criterio por criterio. Desde la primera prueba el plan sale sin mi revisión previa.</td></tr>
+<tr><td>Dónde vive</td><td>Un documento por semana y el reporte como archivo aparte.</td><td>Una base de datos. Plan, cierre y reporte leen las mismas filas.</td></tr>
+<tr><td>Qué se mide</td><td>Tiempo de ciclo de tareas: actividad.</td><td>Eficacia del compromiso y avance por peldaños, con el veredicto del líder junto al del agente.</td></tr>
+<tr><td>Cómo se evalúa al líder</td><td>Mi impresión en las reuniones uno a uno.</td><td>Una ficha semanal por escrito, con un acuerdo de mejora y cómo se comprueba.</td></tr>
+<tr><td>Si el director no está</td><td>No había plan de la semana.</td><td>El ciclo corre. En una semana de octubre el equipo planeó, ejecutó y cerró sin mí.</td></tr>
+</table>
+
+<h2>Cómo llegamos</h2>
+<ol class="hitos">
+  <li><span>Agosto</span><div><b>Calificamos el compromiso, no la actividad.</b> Criterios observables con veredicto de 1, 0.5 o 0.</div></li>
+  <li><span>Septiembre</span><div><b>Rediseño.</b> De documentos a una base de criterios con identificador estable y tres tareas por semana.</div></li>
+  <li><span>21 a 25 sep</span><div><b>Primer plan semanal hecho por el agente</b> y publicado sin mi revisión previa.</div></li>
+  <li><span>24 sep</span><div><b>Frentes y peldaños.</b> El avance deja de calcularse con criterios.</div></li>
+  <li><span>Octubre</span><div><b>Primer mes completo:</b> 4 objetivos, 7 frentes y 35 criterios de arranque. Una semana sin director.</div></li>
+  <li><span>30 oct</span><div><b>Forma y fondo</b> en cada criterio.</div></li>
+  <li><span>Noviembre</span><div><b>La ficha de gestión llega al líder.</b> Antes se generaba y nadie la recibía.</div></li>
+  <li><span>Diciembre</span><div><b>La transcripción de cada sesión llega sola</b> y la ficha se entrega cuando el líder planea su semana.</div></li>
+  <li class="pend"><span>Pendiente</span><div><b>Que cada fase arranque sola por reloj.</b></div></li>
+</ol>
+
+<h2>Resultados</h2>
+<div class="falta"><b>Primero, lo que todavía no hay.</b>
+<ul>
+  <li>No medí mi tiempo antes ni después. No hay registro de horas, así que no voy a inventar un ahorro.</li>
+  <li>El ciclo no se dispara solo. Lo automático es la ejecución de cada fase, no el arranque.</li>
+  <li>No hay una comparación limpia de cumplimiento: en agosto medíamos con otro formato.</li>
+  <li>No hay evidencia todavía de que más eficacia produzca más resultado de negocio.</li>
+  <li>La muestra es chica: de cinco a ocho líderes y unas doce semanas.</li>
+</ul></div>
+<div class="cifras">
+  <div class="cifra"><b>5–6 de 7</b><span>líderes refinaron sus criterios por su cuenta en la primera semana sin mi revisión</span></div>
+  <div class="cifra"><b>5 de 5</b><span>líderes contestaron su compromiso a tiempo en las dos primeras semanas planeadas de diciembre</span></div>
+  <div class="cifra"><b>1 semana</b><span>en la que el equipo planeó, ejecutó y cerró sin director</span></div>
+</div>
+<p style="margin-top:24px">La eficacia bajó al pasar al nuevo método. Mi lectura: no es que el equipo cumpla menos, es que la vara se volvió más exigente. Hoy se califica contra una línea escrita y firmada, con evidencia de un tercero. Y el veredicto que declara cada líder puede quedar arriba o abajo del final: hubo semanas en que el equipo se subcalificó y otras en que se sobrecalificó. Esa diferencia es lo que se conversa.</p>
+
+<h2>Lo que tuvimos que corregir</h2>
+<div class="fichas">
+  <div class="ficha"><h3>El avance podía dar 100% sin resultado</h3><dl><dt>Qué pasó</dt><dd>Si los criterios del mes pesaban 1, cumplir los de arranque daba 100% aunque la meta no existiera.</dd><dt>Cómo se corrigió</dt><dd>Separamos eficacia y avance. El avance pasó a peldaños del frente.</dd></dl></div>
+  <div class="ficha"><h3>Criterios mal hechos que cazaron los líderes</h3><dl><dt>Qué pasó</dt><dd>En el primer plan sin mi revisión, varios criterios no eran observables. Un líder señaló cuatro.</dd><dt>Cómo se leyó</dt><dd>Como señal de que la responsabilidad ya se había transferido.</dd></dl></div>
+  <div class="ficha"><h3>El peldaño castigaba frentes de una sola unidad</h3><dl><dt>Qué pasó</dt><dd>Un frente con un solo despliegue quedaba en P1 todo el mes y saltaba a P4 el último día.</dd><dt>Cómo se corrigió</dt><dd>Si el total es 1, se cuentan las condiciones que hacen que esa unidad cuente. El peldaño mide distancia a la meta, no califica al líder.</dd></dl></div>
+  <div class="ficha"><h3>Parciales por el número con el fondo cumplido</h3><dl><dt>Qué pasó</dt><dd>Entregar 20 de 21 quedaba en Parcial aunque el propósito estuviera cumplido. Los líderes lo defendieron en la sesión.</dd><dt>Cómo se corrigió</dt><dd>Cada criterio declara forma y fondo.</dd></dl></div>
+  <div class="ficha"><h3>Las fichas de gestión nunca llegaban</h3><dl><dt>Qué pasó</dt><dd>Seis semanas de fichas quedaron guardadas. El procedimiento terminaba en firmar y no tenía paso de entrega. Lo detectaron los líderes al preguntar por su evaluación.</dd><dt>Cómo se corrigió</dt><dd>Entrega obligatoria, con candado: ninguna fase nueva arranca si la ficha anterior no se entregó.</dd></dl></div>
+</div>
+
+<h2>Lo que aprendí</h2>
+<ol>
+  <li><b>Automatizar no es lo difícil. Repartir la firma sí.</b> El valor apareció cuando cada líder escribió su criterio, no cuando el agente lo redactó mejor.</li>
+  <li><b>Cada línea tiene que decir quién la escribió.</b> Firmado por el director, propuesto por su dueño o inferido por el agente. Sin eso, nadie sabe qué está discutiendo.</li>
+  <li><b>Un procedimiento que termina en «firmar» no ha terminado.</b> Si no tiene paso de entrega, el trabajo no existe para quien lo necesita.</li>
+  <li><b>Medir distinto cambia la conversación.</b> Separar cumplimiento de avance nos quitó el 100% que no significaba nada.</li>
+</ol>
+
+<h2>Lo que sigue</h2>
+<p>Que cada fase arranque sola por reloj, medir el tiempo que dedico al ciclo y contrastar la certeza del mes contra lo que de verdad se logró al cierre.</p>
+
+<p class="cierre">La meta no era planear más rápido. Era <em>que el plan no dependiera de mí.</em></p>
+</div></section>
+
+<footer><div class="wrap">Jesús Alejandre · <a href="../index.html">Volver al portafolio</a></div></footer>
+<script src="../vivo.js"></script>
+</body></html>

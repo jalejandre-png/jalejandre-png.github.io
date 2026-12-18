@@ -1,0 +1,140 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caso: un motor de diseño con IA que no se aprueba solo · Jesús Alejandre</title>
+<meta name="description" content="Cómo armé un sistema que diseña prototipos con IA, se deja medir por revisores independientes y deja la firma a una persona.">
+<meta property="og:title" content="Caso: un motor de diseño con IA que no se aprueba solo">
+<meta property="og:description" content="Qué logró, qué falta y qué aprendí de sus errores.">
+<meta property="og:image" content="https://jalejandre-png.github.io/img/og-motor.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../estilo.css"></head><body>
+<nav><div class="wrap"><a class="marca" href="../index.html">Jesús Alejandre<span>.</span></a><ul><li><a href="../index.html#casos">Casos</a></li><li><a href="../index.html#contacto">Contacto</a></li></ul></div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="kick">Caso 01 · Producto nativo de IA</div>
+  <h1 style="font-size:clamp(36px,5.4vw,64px)">Un motor de diseño con IA que propone, se deja medir <em>y no se aprueba solo.</em></h1>
+  <div class="meta">
+    <div><b>Mi rol</b><span>Director de Producto. Diseñé el método, dirigí el piloto y firmé cada cambio al motor.</span></div>
+    <div><b>Contexto</b><span>Microfinanciera mexicana de crédito grupal para mujeres microempresarias.</span></div>
+    <div><b>Periodo</b><span>Noviembre y diciembre de 2026.</span></div>
+    <div><b>Estado</b><span>Versión 1.0, candidata a piloto supervisado. Nada en producción.</span></div>
+  </div>
+</div></header>
+
+<section class="caso" style="padding-top:20px;border:0"><div class="wrap">
+
+<h2 style="margin-top:20px">El problema</h2>
+<p>Nuestro producto atiende a cuatro tipos de personas: clientas que revisan su crédito en el celular, coordinadoras de campo que visitan grupos, equipos de oficina que operan la cartera y prospectas que todavía no confían en nosotros. Había muchas más ideas y flujos por resolver que capacidad de diseño para resolverlos bien.</p>
+<p>Y cuando se diseñaba rápido se perdía justo lo que más importa: las reglas del negocio, el cuidado de la clienta (no exhibirla ante su grupo, no empujarla a endeudarse) y una identidad consistente.</p>
+
+<h2>Por qué no bastaba con pedirle pantallas a una IA</h2>
+<ol>
+  <li><b>Inventa.</b> Afirma horarios o condiciones que nadie ha definido.</li>
+  <li><b>No conoce a nuestras usuarias.</b> Propone rankings o colores que califican personas. En un crédito grupal eso hace daño.</li>
+  <li><b>Se califica sola.</b> Si quien diseña dice que su diseño está bien, nadie mide nada.</li>
+</ol>
+<p>No necesitaba algo que dibujara más rápido. Necesitaba un sistema de trabajo que diseñe con nuestro conocimiento, separe lo confirmado de lo propuesto, se deje medir por alguien más y le entregue a un Product Designer un borrador maduro para refinar.</p>
+
+<h2>Cómo funciona</h2>
+<div class="capas">
+  <div class="capa c1"><b>Lo que sabemos</b><span>Seis principios de experiencia nacidos de investigación con clientas, reglas que no se rompen y una dirección visual con tokens. Un pago registrado nunca se muestra como pagado; el riesgo nunca pinta a una persona de rojo.</span></div>
+  <div class="capa c2"><b>Cómo diseña</b><span>Un solo diseñador integral por encargo. Pregunta solo lo que cambiaría una decisión, cita de dónde sale cada una, decide la dirección de arte antes del primer trazo y construye un prototipo navegable con datos ficticios.</span></div>
+  <div class="capa c3"><b>Cómo se mide</b><span>Dos revisores en sesiones separadas que nunca ven la defensa de quien diseñó. Uno revisa contra el sistema de diseño y otro se pone en los zapatos de la usuaria. Manda la nota más baja, y seis condiciones obligatorias no se compensan con nota.</span></div>
+  <div class="capa c4"><b>Quién firma</b><span>El Product Designer firma cada diseño. Yo firmo los cambios al motor. Negocio, Riesgo y Operación deciden sus reglas: una decisión de diseño nunca autoriza una política.</span></div>
+</div>
+
+<h2>Lo que propuso</h2>
+<p>Cuatro pantallas de dos productos distintos, en su versión final. Desliza para verlas todas.</p>
+<div class="vitrina">
+  <figure class="tel"><img src="../img/v2/compromiso.jpg" alt="Agenda del día con visitas ordenadas por importancia"><figcaption>La herramienta de campo orienta el día: una cifra, las visitas ordenadas por importancia y el porqué de cada una.</figcaption></figure>
+  <figure class="tel"><img src="../img/v2/registrar.jpg" alt="Hoja para registrar una visita"><figcaption>Registrar es una sola pregunta. Lo que aún no está definido se dice en la pantalla.</figcaption></figure>
+  <figure class="tel"><img src="../img/v2/bienvenida.jpg" alt="Bienvenida de la app de clientas con tres caminos"><figcaption>Bienvenida con tres caminos, incluido «¿No puedes entrar?» siempre visible.</figcaption></figure>
+  <figure class="tel"><img src="../img/v2/recuperar.jpg" alt="Elegir qué pasó para recuperar el acceso"><figcaption>Recuperar el acceso desde situaciones reales, sin ir a una sucursal.</figcaption></figure>
+</div>
+<div class="video">
+  <video src="../img/v2/recorrido.mp4" autoplay muted loop playsinline poster="../img/v2/compromiso.jpg"></video>
+  <div><h3>El recorrido, en 22 segundos</h3><p>Abrir la agenda, tocar la visita que sigue, leer por qué importa hoy y registrarla. Al volver, la cifra sube y la siguiente visita queda destacada.</p><p class="nota">Grabado del prototipo navegable, con datos ficticios.</p></div>
+</div>
+
+<h2>Cómo investigó afuera</h2>
+<p>Cuando lo nuestro no alcanza, el motor busca en una biblioteca de pantallas de apps publicadas. Tiene un presupuesto de cuatro búsquedas por encargo, usa términos genéricos y nunca envía información de la empresa ni de las clientas. Una referencia prueba que una solución existe, no que funcione para nuestras usuarias. Por eso cada hallazgo pasa por tres filtros: quiénes son ellas, qué reglas tenemos y qué está confirmado.</p>
+<p>Un ejemplo. La agenda ya funcionaba, pero el avance, la importancia de cada visita y la siguiente acción competían por la atención. Hizo cuatro búsquedas, una por necesidad. De 32 resultados solo 3 eran de finanzas y ninguno era una agenda. Lo útil vino de apps de lectura, meditación, idiomas y bancos digitales.</p>
+<table class="ref">
+<tr><th>Patrón encontrado</th><th>Lo que tomó</th><th>Lo que descartó y por qué</th></tr>
+<tr><td>Meta del día con el botón para continuar en la misma pieza <span>app de lectura</span></td><td>Unir meta y acción: el botón continúa la visita que sigue.</td><td>La palomita de «meta cumplida». Todavía no está definido cuándo una visita cuenta como cumplida.</td></tr>
+<tr><td>Medidor partido en unidades <span>app de meditación</span></td><td>Seis tramos, uno por visita: el avance se cuenta en visitas, no en porcentaje.</td><td>Rachas y fondo oscuro. Es presión de hábito, y esto es un trabajo.</td></tr>
+<tr><td>Uno grande arriba, el resto pequeño <span>apps de idiomas y de video</span></td><td>La importancia por escala: la visita que sigue ocupa el bloque de foco.</td><td>El carrusel horizontal, porque esconde visitas del compromiso.</td></tr>
+<tr><td>Una línea en la lista que marca un límite <span>app de aprendizaje con tabla de posiciones</span></td><td>La línea como frontera: «hasta aquí llega tu compromiso».</td><td><b>Puntos, posiciones y competencia entre personas.</b> Ordenar a quienes visitan grupos convierte una herramienta de trabajo en un tablero de vigilancia.</td></tr>
+<tr><td>Barra proporcional al valor <span>app para correr</span></td><td>Nada.</td><td><b>Obligaría a ponerle un número a la importancia de cada visita.</b> La importancia se lee en el orden y en la razón, no en una fórmula.</td></tr>
+</table>
+<p style="margin-top:22px">El resultado fueron tres direcciones con los mismos datos, en unos 9 minutos. El motor recomendó la B. Elegir sigue siendo trabajo de una persona.</p>
+<div class="vitrina oscura">
+  <figure class="tel"><img src="../img/v2/dir-a.jpg" alt="Dirección A, el recorrido"><figcaption><b>A · El recorrido.</b> El avance vive en el camino.</figcaption></figure>
+  <figure class="tel"><img src="../img/v2/dir-b.jpg" alt="Dirección B, lo que sigue"><figcaption><b>B · Lo que sigue.</b> Compromiso y siguiente acción en un solo bloque.</figcaption></figure>
+  <figure class="tel"><img src="../img/v2/dir-c.jpg" alt="Dirección C, el peso de cada visita"><figcaption><b>C · El peso de cada visita.</b> La cifra crece con la importancia.</figcaption></figure>
+</div>
+
+<h2>Cómo sustenta cada decisión</h2>
+<p>Las pantallas no cargan un panel de explicaciones: lo que ve la usuaria va separado de la documentación. Cada prototipo llega con un expediente donde cada decisión material se registra igual: necesidad, fuente, decisión, efecto esperado y límite.</p>
+<div class="fichas">
+  <div class="ficha"><div class="kick">Decisión · agenda de campo</div><h3>El compromiso es un número cerrado, no etiquetas de prioridad</h3>
+    <dl><dt>Necesidad</dt><dd>Saber qué toca hoy y por qué. La versión de origen mezclaba metas trimestrales con etiquetas «crítica, importante, opcional» en rojo.</dd>
+    <dt>Fuente</dt><dd>El trabajo de la usuaria («saber qué me toca y por qué»), una regla de composición (una cifra domina y las demás explican) y una regla de color (el rojo es para algo que falló, nunca para calificar).</dd>
+    <dt>Decisión</dt><dd>Una sola cifra con unidad y las visitas ordenadas por importancia, cada una con una frase de por qué hoy.</dd>
+    <dt>Efecto esperado</dt><dd>Encontrar lo urgente al primer vistazo sin sentirse calificada.</dd>
+    <dt>Límite</dt><dd>No se ha probado con usuarias. Falta investigar si «tu líder ve tu avance» se percibe como transparencia o como vigilancia.</dd></dl></div>
+  <div class="ficha"><div class="kick">Decisión · agenda de campo</div><h3>Registrar no es cumplir</h3>
+    <dl><dt>Necesidad</dt><dd>Contar el avance del día.</dd>
+    <dt>Fuente</dt><dd>Regla de gobierno: no presentar como real una regla que no está confirmada. La regla de cuándo una visita cuenta como cumplida todavía no existe.</dd>
+    <dt>Decisión</dt><dd>La cifra cuenta registros, no visitas cumplidas. Sin palomitas, sin verde y sin conteos por categoría.</dd>
+    <dt>Efecto esperado</dt><dd>Que la herramienta no afirme algo que el negocio no ha decidido.</dd>
+    <dt>Límite</dt><dd>Cuando se defina la regla, cambian la cifra y los textos.</dd></dl></div>
+</div>
+
+<h3 style="margin-top:50px">Lo no definido se dice en la pantalla</h3>
+<p>Justo donde se toma la decisión, la hoja de registro declara sus dos huecos: la evidencia de la visita queda fuera de este prototipo y la regla de cumplimiento no existe. Quien lo prueba, revisor o usuaria, no debe tomar por hecho algo que nadie decidió.</p>
+
+<h3 style="margin-top:50px">Lo que encontraron los revisores, y cómo se resolvió</h3>
+<p>En la primera ronda, los dos revisores encontraron por separado el mismo problema: la agenda trataba las visitas como si tuvieran estados oficiales, con una palomita verde y un desglose de «cumplidas» que nadie había definido. Si se implementaba así, nacía un vocabulario nuevo fuera del sistema. En la segunda ronda la cifra pasó a contar registros, salieron la palomita y el verde, y la propuesta de un vocabulario de estados se elevó como decisión de diseño y de Producto.</p>
+<div class="antes">
+  <figure class="tel"><img src="../img/v2/ronda1.jpg" alt="Ronda 1 con palomita verde y visitas cumplidas"><figcaption><b>Ronda 1.</b> «2 de 6 visitas cumplidas», palomita verde y desglose por categoría.</figcaption></figure>
+  <div class="flecha">→</div>
+  <figure class="tel"><img src="../img/v2/ronda2.jpg" alt="Ronda 2 con visitas registradas"><figcaption><b>Ronda 2.</b> «2 de 6 visitas registradas», marcas con número y el reporte dicho en texto.</figcaption></figure>
+</div>
+
+<h2>Lo que decidí y por qué</h2>
+<table>
+<tr><th>Decisión</th><th>Por qué</th></tr>
+<tr><td>Un diseñador integral por encargo, no una cadena de agentes</td><td>Para no partir la intención de un diseño en pedazos. Prefiero paralelizar encargos.</td></tr>
+<tr><td>Revisión siempre en sesiones separadas</td><td>Quien diseña y se revisa confirma lo que diseñó, no lo que se rompe.</td></tr>
+<tr><td>Bajé el umbral visual de 20 a 18 de 24</td><td>Con revisores ciegos, nuestra mejor pantalla sacaba 18 y 19. Un umbral que ni el mejor ejemplo alcanza no mide nada.</td></tr>
+<tr><td>Máximo dos rondas de corrección por encargo</td><td>Para medir la capacidad del motor, no la de mi insistencia.</td></tr>
+<tr><td>A mitad del piloto pasé de refinar diseños a medir capacidades</td><td>Si el resultado depende de quien dirige al motor, eso es un hueco del motor, no un logro.</td></tr>
+<tr><td>Declaré la versión 1.0 «candidata a piloto»</td><td>La prueba integral no pasó la compuerta. Prefiero entregar con la etiqueta correcta.</td></tr>
+</table>
+
+<h2>Resultados</h2>
+<div class="cifras">
+  <div class="cifra"><b>21–56</b><span>minutos de reloj por flujo navegable</span></div>
+  <div class="cifra"><b>9 min</b><span>tres direcciones visuales con los mismos datos</span></div>
+  <div class="cifra"><b>61/61</b><span>pruebas de comportamiento, escritas antes de construir</span></div>
+  <div class="cifra"><b>19/24</b><span>calidad visual, al nivel de nuestra mejor referencia</span></div>
+</div>
+<div class="falta"><b>Lo que todavía no hay.</b> Ningún prototipo ha pasado la compuerta completa, nada se ha probado con clientas reales ni en campo, y el equipo de tecnología aún no recibe el motor. No tengo línea base para afirmar cuánto tiempo ahorra.</div>
+
+<h2>Lo que aprendí</h2>
+<ol>
+  <li><b>La autoverificación confirma lo que diseñaste, no lo que se rompe.</b> Tres veces las pruebas propias pasaron completas (6 de 6, 36 de 36, 106 de 106) y la revisión independiente encontró defectos las tres. Ahora las pruebas se escriben antes de construir y revisan lo que ve la usuaria en todas las pantallas.</li>
+  <li><b>El motor afirmaba lo que no estaba definido.</b> Inventó un horario de atención. Hoy lo no confirmado se dice en la propia interfaz y queda como hipótesis con responsable.</li>
+  <li><b>Contaminé a mis propios revisores.</b> Guardé resultados donde el siguiente revisor podía verlos. Ahora ningún resultado se guarda ahí.</li>
+  <li><b>La rúbrica se aplanaba.</b> De 112 notas, 89 fueron un 2. Mi criterio estético distinguía versiones que la rúbrica calificaba igual. El revisor automático no sustituye el criterio humano.</li>
+  <li><b>Sobrevendí un avance.</b> Una página decía que ya habíamos entregado a tecnología cuando solo estaba listo para entregarse. Lo corregí.</li>
+  <li><b>Insistir no es mejorar.</b> Una segunda ronda subió la nota y metió un error nuevo. Limitar rondas y medir fue más útil que pulir sin fin.</li>
+</ol>
+
+<h2>Lo que sigue</h2>
+<p>Un piloto supervisado con tecnología, el primer encargo en conjunto con un Product Designer y la primera validación con usuarias reales. Para hablar de impacto mediré el tiempo de un Product Designer con y sin el motor en un encargo comparable, y cuántos borradores llegan a implementarse.</p>
+<p class="cierre">La IA propone.<br><em>El humano firma.</em></p>
+</div></section>
+
+<footer><div class="wrap"><a class="cta" href="../index.html#casos">← Ver todos los casos</a><a class="cta sec" href="https://www.linkedin.com/in/jesusalejandrecarvajal/">Escríbeme en LinkedIn</a></div></footer>
+<script src="../vivo.js"></script>
+</body></html>
